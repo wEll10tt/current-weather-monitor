@@ -12,6 +12,22 @@ A small Windows desktop app for keeping an eye on the weather in a few favorite 
 
 Weather data comes from [Open-Meteo](https://open-meteo.com/) (free, no account or key needed). The credit is shown at the bottom of the window, as its license asks.
 
+## Screenshots
+
+The places shown are sample cities.
+
+| Compact view | Location details |
+|---|---|
+| ![Compact view listing saved places with current temperature and conditions](screenshots/compact.png) | ![Side panel with today's high, low and forecast summary](screenshots/details.png) |
+
+**Weekly view**
+
+![Weekly view with a 7-day forecast for each saved place](screenshots/weekly.png)
+
+| Settings | First launch |
+|---|---|
+| ![Settings panel with units and saved locations](screenshots/settings.png) | ![First launch with the location search open](screenshots/first_launch.png) |
+
 ## Starting it
 
 1. Double-click **Start Weather.bat**.
