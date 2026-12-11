@@ -1,0 +1,17 @@
+# Private Python environment, rebuilt on each PC by Setup.bat
+.venv/
+venv/
+
+# Python's compiled-code caches
+__pycache__/
+*.pyc
+
+# Your personal data, created when the app runs:
+#   data/settings.json  saved locations, units, window position, pin
+#   data/cache.json     last downloaded forecast
+#   data/error_log.txt  problem reports, if any
+data/
+
+# Windows clutter
+Thumbs.db
+desktop.ini

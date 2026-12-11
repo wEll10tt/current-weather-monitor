@@ -1,0 +1,6 @@
+# Installed into this folder's private environment by Setup.bat:
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+# tkinter (the window toolkit) ships with Python from python.org.
+
+# Draws the smooth weather icons and rounded cards.
+pillow>=10.0
