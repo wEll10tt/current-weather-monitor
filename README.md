@@ -57,3 +57,20 @@ To start fresh, close the app and delete the `data` folder.
 ## Display scaling
 
 The app is DPI-aware, so it stays sharp at 100%, 125%, 150% and higher. To preview another scaling without changing Windows settings, set `WEATHER_TEST_SCALE` (for example `1.5`) before starting it from a terminal.
+
+## AI-assisted development methodology
+
+This project was built through human-directed, AI-assisted development.
+
+**My role (project owner):**
+
+- Defined the **functional requirements**: up to 6 saved locations with 3 in the compact view, a details panel, a 7-day weekly view, °F by default, each place's local time, a 20-minute refresh with a "last updated" time, an always-on-top pin, a close-only window, and settings that persist between launches.
+- Set the **scope limits**: no maps, severe-weather alerts, hourly charts, accounts, minimize button or system tray.
+- Set the **visual direction**: a sleek, modern look that feels calm and uncluttered, with a restrained palette, a consistent icon set instead of emoji, understated transitions, and legibility at different Windows display-scaling settings.
+- Set the **technical requirements**: Open-Meteo as the first provider with its attribution shown, weather-data access kept separate from the interface, and graceful handling of loading, missing data and network errors.
+- **Ran acceptance testing** on my own PC, reported issues, and reviewed the fixes.
+- Directed preparation of this public version: excluding personal data and the local Python environment, adding screenshots that use sample cities, and this disclosure.
+
+**Claude Code (Anthropic) supported the software implementation:** writing the Python source, tests and documentation to those requirements, choosing the specific colors, layout details and icon designs within my visual direction, and running checks: the automated tests, live data runs, a simulated network failure, a preview at 150% display scaling, and a memory check over repeated screen redraws.
+
+The requirements, scope, visual direction and development and acceptance decisions came from the project owner. The AI was used as an implementation tool, with its output checked against those criteria.
