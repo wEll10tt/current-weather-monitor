@@ -1,4 +1,4 @@
-# Weather
+# Current Weather Monitor Desktop App
 
 A small Windows desktop app for keeping an eye on the weather in a few favorite places.
 
